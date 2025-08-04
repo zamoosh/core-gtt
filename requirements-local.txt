@@ -1,0 +1,5 @@
+black
+colorful-logging
+cython
+uvicorn
+model-bakery
